@@ -11,3 +11,6 @@ Testing will be done using Jest for api calls and such while majority of fronten
 Bazel will be used to manage the mono repo.
 
 # More and better descriptions to be added
+
+# Notable Dependencies
+e.g. node module for storing data on device
