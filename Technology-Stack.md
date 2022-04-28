@@ -1,7 +1,7 @@
-#Frontend/UI
+# Frontend/UI
 The frontend will make use of react-angular.
 
-#Backend
+# Backend
 The backend will heavily rely on AWS services specifically AWS amplify (not including cognito).
 
 #Testing
