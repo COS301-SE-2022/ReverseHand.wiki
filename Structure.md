@@ -13,7 +13,8 @@ For an explanation on semantic versioning see [here](https://semver.org/)
 ## Naming Conventions
 Following typescript convention:
 * camelCase will be used for variables and functions.
-* PascalCase will be used for classes and all caps will be used for constants.
+* PascalCase will be used for classes
+* All caps will be used for constants.
 
 A typescript formatter will be used to format the code.
 
