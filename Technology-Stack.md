@@ -7,4 +7,7 @@ The backend will heavily rely on AWS services specifically AWS amplify (not incl
 #Testing
 Testing will be done using Jest for api calls and such while majority of frontend testing and e2e testing will make use of Cypress.
 
+# Repo
+Bazel will be used to manage the mono repo.
+
 # More and better descriptions to be added
