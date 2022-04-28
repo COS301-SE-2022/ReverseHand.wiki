@@ -18,8 +18,12 @@ A typescript formatter will be used to format the code.
 Gitmoji will be used for every commit message.
 
 # Pull Requests
-Every pull request will require a gitmoji as well as what feature it involves. A short description is also required as well as the necessary labels (to be decided later).
-Every pull request will need a reviewer which is not the person who made the pull request.
+Every Pull Request will require:
+* A gitmoji
+* What feature it involves
+* A short description about the PR
+* The necessary labels (to be decided later)
+* A reviewer which is not the person who made the pull request.
 
 # Projects
 Every demo will have its own project board e.g. demo1 and every feature/subsystem will have its own project e.g LoginPage
