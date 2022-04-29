@@ -4,6 +4,7 @@ This page describes the overall file structure of the project and other conventi
 
 # Branches and Pull Requests
 ## Branching Strategy
+[GitLab Flow](https://www.flagship.io/git-branching-strategies/) will be used as the branching strategy
 
 # Versioning
 Semantic versioning will be used.
