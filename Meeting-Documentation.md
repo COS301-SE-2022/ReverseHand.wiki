@@ -6,6 +6,7 @@ Michael asked for progress updates:
 * Charlotte discussed the start of introduction
 * Cara discussed research on Flutter file structure
 * Richard presented current class diagram structure
+* Alexander made comment on progress for repository badges
 
 Class diagram discussion:
 * Different class diagram options mentioned
