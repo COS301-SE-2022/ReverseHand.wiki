@@ -1,20 +1,4 @@
 ## April 2022
-### 04/29/2022
-12:00 - Start of Meeting
-
-Michael discussed issues:
-* Issues regarding ionic were mentioned
-* Potential change to flutter was suggested
-* Discussed switching to nx from bazel
-
-SRS:
-* Sections were divided amongst members of the group
-* Charlotte - Introduction
-* Michael - Quality Requirments
-
-08:14 - End of meeting
-Next session provisionally 04/30/2022 @ 08:00
-
 ### 04/30/2022
 08:00 - Start of meeting
 
@@ -32,3 +16,38 @@ Use case diagrams discussion:
 
 08:14 - End of meeting
 Next session provisionally 05/01/2022 @ 12:00
+
+### 04/29/2022
+12:00 - Start of Meeting
+
+Michael discussed issues:
+* Issues regarding ionic were mentioned
+* Potential change to flutter was suggested
+* Discussed switching to nx from bazel
+
+SRS:
+* Sections were divided amongst members of the group
+* Charlotte - Introduction
+* Michael - Quality Requirements
+
+08:14 - End of meeting
+Next session provisionally 04/30/2022 @ 08:00
+
+### 04/28/2022
+21:30 - Start of Meeting
+
+Project Board
+* Board was created
+* Jobs were given out to various members
+
+Demo 1
+* Was discussed and an overview of what needs to be done was given
+* Deadlines were set for various jobs and an overall deadline for when everything regarding demo 1 must be done
+
+Structure
+* Versioning was discussed and decided upon
+* Branching strategy decision was given to Michael
+* Various other things were discussed such as pull request structure
+
+22:30 - End of meeting
+Next session provisionally 04/29/2022 @ 12:00
