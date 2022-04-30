@@ -1,6 +1,7 @@
 ## April 2022
 ### 04/30/2022
 08:00 - Start of meeting<br>
+
 Michael asked for progress updates:<br>
 * Charlotte discussed the start of introduction<br>
 * Cara discussed research on Flutter file structure<br>
