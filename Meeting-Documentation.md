@@ -1,4 +1,20 @@
 ## April 2022
+### 04/29/2022
+12:00 - Start of Meeting
+
+Michael discussed issues:
+* Issues regarding ionic were mentioned
+* Potential change to flutter was suggested
+* Discussed switching to nx from bazel
+
+SRS:
+* Sections were divided amongst members of the group
+* Charlotte - Introduction
+* Michael - Quality Requirments
+
+08:14 - End of meeting
+Next session provisionally 04/30/2022 @ 08:00
+
 ### 04/30/2022
 08:00 - Start of meeting<br>
 
@@ -15,4 +31,4 @@ Use case diagrams discussion:<br>
 * Three main use case diagrams - Whole system, Consumer side, Tradesman side<br>
 
 08:14 - End of meeting<br>
-Next session provisionally 05/30/2022 @ 12:00<br>
+Next session provisionally 05/01/2022 @ 12:00<br>
