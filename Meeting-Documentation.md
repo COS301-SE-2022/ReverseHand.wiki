@@ -3,8 +3,8 @@
 08:00 - Start of meeting<br>
 Michael asked for progress updates:<br>
 >Charlotte discussed the start of introduction<br>
- Cara discussed research on Flutter file structure<br>
- Richard presented current class diagram structure<br>
+>Cara discussed research on Flutter file structure<br>
+>Richard presented current class diagram structure<br>
 Class diagram discussion:<br>
  Different class diagram options mentioned<br>
  Whether they should be split for certain profiles, etc.<br>
