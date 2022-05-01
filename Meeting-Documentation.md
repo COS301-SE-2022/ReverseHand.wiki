@@ -1,5 +1,22 @@
 ## April 2022
 ### 04/30/2022
+12:30 - Start of meeting
+Progress updates:
+* Michael having issues with monorepo 
+* System requirements are done by Michael
+* Flutter vs Ionic - ongoing to find which will work
+* Charlotte and Cara will discuss file structure separately
+* Cara will start with use cases today
+* Alexander discussed system decomposition- his diagram was confirmed
+* Richard continues with class diagrams
+SRS finalization:
+* Michael will do acceptance criteria
+* Charlotte will finish user characteristics
+Next meeting 02/05/2022 @ 18:00/19:00
+12:39 - End of meeting
+
+
+### 04/30/2022
 08:00 - Start of meeting
 
 Michael asked for progress updates:
