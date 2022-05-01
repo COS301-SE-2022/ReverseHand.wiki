@@ -1,6 +1,7 @@
 ## April 2022
 ### 04/30/2022
 12:30 - Start of meeting
+
 Progress updates:
 * Michael having issues with monorepo 
 * System requirements are done by Michael
