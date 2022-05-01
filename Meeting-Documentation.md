@@ -1,5 +1,5 @@
 ## April 2022
-### 04/30/2022
+### 01/05/2022
 12:30 - Start of meeting
 
 Progress updates:
@@ -19,7 +19,7 @@ SRS finalization:
 
 Next meeting 02/05/2022 @ 18:00/19:00
 
-### 04/30/2022
+### 30/04/2022
 08:00 - Start of meeting
 
 Michael asked for progress updates:
@@ -39,7 +39,7 @@ Use case diagrams discussion:
 
 Next session provisionally 05/01/2022 @ 12:00
 
-### 04/29/2022
+### 29/04/2022
 12:00 - Start of Meeting
 
 Michael discussed issues:
@@ -55,7 +55,7 @@ SRS:
 08:14 - End of meeting
 Next session provisionally 04/30/2022 @ 08:00
 
-### 04/28/2022
+### 28/04/2022
 21:30 - Start of Meeting
 
 Project Board
