@@ -10,6 +10,7 @@ Progress updates:
 * Cara will start with use cases today
 * Alexander discussed system decomposition- his diagram was confirmed
 * Richard continues with class diagrams
+
 SRS finalization:
 * Michael will do acceptance criteria
 * Charlotte will finish user characteristics
