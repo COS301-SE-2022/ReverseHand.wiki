@@ -16,6 +16,7 @@ SRS finalization:
 * Charlotte will finish user characteristics
 
 12:39 - End of meeting
+
 Next meeting 02/05/2022 @ 18:00/19:00
 
 ### 04/30/2022
@@ -35,6 +36,7 @@ Use case diagrams discussion:
 * Three main use case diagrams - Whole system, Consumer side, Tradesman side
 
 08:14 - End of meeting
+
 Next session provisionally 05/01/2022 @ 12:00
 
 ### 04/29/2022
