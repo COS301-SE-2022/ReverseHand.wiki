@@ -14,9 +14,9 @@ Progress updates:
 SRS finalization:
 * Michael will do acceptance criteria
 * Charlotte will finish user characteristics
-Next meeting 02/05/2022 @ 18:00/19:00
-12:39 - End of meeting
 
+12:39 - End of meeting
+Next meeting 02/05/2022 @ 18:00/19:00
 
 ### 04/30/2022
 08:00 - Start of meeting
