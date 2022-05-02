@@ -1,4 +1,44 @@
 ## May 2022
+### 02/05/2022
+18:00 - Start of meeting
+
+Monorepo:
+* Repository will be created tonight
+* Flutter will be used
+* Layer-first structure will be used over feature-first structure
+
+Meeting with industry partner:
+* Currently waiting for industry partner to confirm a time
+* AWS Account setup will be confirmed with them. A member might have to register with their credit card
+* General idea of the app will be confirmed with them
+* Group members did not have any other questions they wanted to be discussed
+
+Sprint timeline:
+* Looking at two sprints between each demo, excluding the first demo. 
+* Google Calendar was created with provisional sprint dates
+
+Diagrams:
+* Add "bid lost" to use case diagram
+* Discussion of where end-to-end encryption should be on traceability matrix and use case diagrams
+* More class diagrams necessary
+
+SRS Document:
+* Essentially done. 
+* Group confirmed that they are happy. Charlotte and Richard are assigned to editing.
+
+To do:
+* Charlotte, Cara and Alexander must set up android emulators ASAP.
+* Adobe XD vs Figma - decision will be made based on what works best with Flutter.
+* Look at redux pattern
+* Resources shared on Flutter
+* Michael will explain nx with Flutter
+
+Outline for coming two weeks:
+Start programming on Tuesday(03/05/2022) and finish Sunday(07/05/2022).
+Monday(08/05/2022) to Thursday(12/05/2022) will be for fixes.
+This outline is also dependent on the CI/CD pipeline.
+
+18:46 - End of meeting 
 
 ### 01/05/2022
 12:30 - Start of meeting
