@@ -34,8 +34,8 @@ To do:
 * Michael will explain nx with Flutter
 
 Outline for coming two weeks:
-Start programming on Tuesday(03/05/2022) and finish Sunday(07/05/2022).
-Monday(08/05/2022) to Thursday(12/05/2022) will be for fixes.
+Start programming on Tuesday (03/05/2022) and finish Sunday (07/05/2022).
+Monday (08/05/2022) to Thursday (12/05/2022) will be for fixes.
 This outline is also dependent on the CI/CD pipeline.
 
 18:46 - End of meeting 
