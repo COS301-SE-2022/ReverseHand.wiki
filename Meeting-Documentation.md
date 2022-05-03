@@ -6,6 +6,7 @@ Creation of Slack Accounts
 * Alexander must still create and join
 
 Explanation of how to set up directory and pull
+
 Guide on how to set up modules in Flutter with nx
 (https://developer.school/tutorials/create-flutter-apps-using-nx-workspaces)
 
