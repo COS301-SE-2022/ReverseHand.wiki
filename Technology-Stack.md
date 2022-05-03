@@ -5,7 +5,7 @@ The frontend will make use of Flutter
 The backend will heavily rely on AWS services, specifically AWS Amplify (not including Cognito).
 
 # Testing
-Testing will be done using Jest for API calls and such while majority of frontend testing and E2E testing will make use of Cypress.
+Flutter/Darts built in testing environment will use.
 
 # Repo
 Nx along with the nxrocks plugin will be used.
