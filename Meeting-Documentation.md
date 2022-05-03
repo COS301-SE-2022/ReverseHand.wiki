@@ -1,4 +1,50 @@
 ## May 2022
+### 03/05/2022: Mentor Meeting
+13:30 - Start of meeting
+Introductions from Matthew and Reinhardt
+David Walker was present to give clarifications to mentors
+
+Doc oriented meetings:
+* Write doc beforehand and discuss in meetings (https://www.justingarrison.com/blog/2021-03-15-the-document-culture-of-amazon/)
+
+Technology Stack:
+* Change made, Flutter will be used over Ionic
+* Nx as monorepo tool
+* No issues from client on these changes
+
+Mrs Baror joined meeting:
+* More clarifications for mentors
+* No questions from mentors
+* Question from students on Amazon Amplify. She advised to be careful using it
+
+Technology Stack continued:
+* Matthew and Reinhardt will get clarification from Mrs Baror on Amazon Amplify
+* Michael explained the alternatives we had in mind
+* Michael explained to mentors that we are not allowed to use Cognito.
+* JWT Tokens, salt and encryption of passwords
+* Mentors asked about the Admin panel. It was clarified that we have added it in the SRS document
+
+CI/CD:
+* Look into Amazon pipeline
+
+AWS Account:
+* Internal account will be set up for us with restrictions
+* We will need to tell them what services we need access to, and how they integrate with other services
+
+Future meetings:
+* Weekly meetings
+* A proposed time will be sent to them today
+
+Our questions to mentors:
+* Scope of admin account: For now, moderation of reviews. Functionality can be added e.g. deactivating accounts
+* Will the app take commissions: Factor this in once payment is being setup.
+* Design requirements for UI: Modern, simplistic, usable. Consider AWS colours
+
+To do:
+* Find out if Matthew and Reinhardt can get access on github
+* Setup slack channel for ease of communication
+* Confirm weekly meetings
+
 ### 02/05/2022
 18:00 - Start of meeting
 
@@ -14,7 +60,7 @@ Meeting with industry partner:
 * Group members did not have any other questions they wanted to be discussed
 
 Sprint timeline:
-* Looking at two sprints between each demo, excluding the first demo. 
+* Looking at two sprints between each demo, excluding the first demo.
 * Google Calendar was created with provisional sprint dates
 
 Diagrams:
@@ -24,11 +70,11 @@ Diagrams:
 
 SRS Document:
 * Essentially done. 
-* Group confirmed that they are happy. Charlotte and Richard are assigned to editing.
+* Group confirmed that they are happy. Charlotte and Richard are assigned to editing
 
 To do:
-* Charlotte, Cara and Alexander must set up android emulators ASAP.
-* Adobe XD vs Figma - decision will be made based on what works best with Flutter.
+* Charlotte, Cara and Alexander must set up android emulators ASAP
+* Adobe XD vs Figma - decision will be made based on what works best with Flutter
 * Look at redux pattern
 * Resources shared on Flutter
 * Michael will explain nx with Flutter
