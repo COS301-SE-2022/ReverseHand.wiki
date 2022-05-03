@@ -1,4 +1,18 @@
 ## May 2022
+### 03/05/2022
+18:00 - Start of meeting
+
+Creation of Slack Accounts
+* Alexander must still create and join
+
+Explanation of how to set up directory and pull
+Guide on how to set up modules in Flutter with nx
+(https://developer.school/tutorials/create-flutter-apps-using-nx-workspaces)
+
+Meetings with mentors:
+* First suggestion - Thursday 13:30
+* Second suggestion - Tuesday 11:30 
+
 ### 03/05/2022: Mentor Meeting
 13:30 - Start of meeting
 
