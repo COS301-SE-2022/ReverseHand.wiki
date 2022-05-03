@@ -13,6 +13,8 @@ Meetings with mentors:
 * First suggestion - Thursday 13:30
 * Second suggestion - Tuesday 11:30 
 
+18:40 - End of meeting
+
 ### 03/05/2022: Mentor Meeting
 13:30 - Start of meeting
 
