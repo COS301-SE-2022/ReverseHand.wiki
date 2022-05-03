@@ -1,7 +1,9 @@
 ## May 2022
 ### 03/05/2022: Mentor Meeting
 13:30 - Start of meeting
+
 Introductions from Matthew and Reinhardt
+
 David Walker was present to give clarifications to mentors
 
 Doc oriented meetings:
