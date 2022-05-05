@@ -21,7 +21,7 @@ Redux:
 To do:
 * What AWS services do we need?
 
-Weekly meetings are set for Thursday 13:30. No meeting today.
+Weekly meetings are set for Thursday 13:30. No meeting on 05/05/2022 as we already had a meeting this week.
 
 20:40 - End of meeting
 
