@@ -1,4 +1,30 @@
 ## May 2022
+
+### 04/04/2022
+20:00 - Start of meeting
+
+Commits not showing:
+* Do not work on fork
+
+From UI side:
+* Are customers also reviewing? This is an optional requirement
+* We need a logo
+* Planned components were described
+* Cara and Charlotte will correspond with Richard on what is in the database
+* Wireframes are created for Demo 1
+
+Redux:
+* Store - Holds the data, immutable
+* Reducer - Can change the store. 
+* Actions - Initiate reducers
+
+To do:
+* What AWS services do we need?
+
+Weekly meetings are set for Thursday 13:30. No meeting today.
+
+20:40 - End of meeting
+
 ### 03/05/2022
 18:00 - Start of meeting
 
