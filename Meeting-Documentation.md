@@ -1,6 +1,30 @@
 ## May 2022
+### 05/05/2022
+17:15 - Start of meeting
 
-### 04/04/2022
+Progress Updates:
+Cara and Charlotte:
+* Done with wireframes and identifying components
+* Busy with components UI - Currently login
+* Biggest impediment is learning Flutter while coding
+
+Richard:
+* Learned how DynamoDB works
+* Will integrate DynamoDB with out Flutter application 
+* Trying to get Flutter working on mac, having problem with developer permissions
+
+Alexander:
+* Coverage and libraries research
+* Will start coding tonight
+
+Michael:
+* Communicated with clients and researched AWS CloudFormation
+
+Remember to make issues yourself
+
+17:22 - End of meeting
+
+### 04/05/2022
 20:00 - Start of meeting
 
 Commits not showing:
