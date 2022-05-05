@@ -3,6 +3,7 @@
 17:15 - Start of meeting
 
 Progress Updates:
+
 Cara and Charlotte:
 * Done with wireframes and identifying components
 * Busy with components UI - Currently login
