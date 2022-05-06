@@ -1,4 +1,33 @@
 ## May 2022
+### 06/05/2022
+13:30 - Start of meeting
+
+Progress Updates:
+
+Charlotte:
+* Worked locally on consumer page
+* Will add local work to consumer branch
+
+Cara:
+* Created consumer and tradesman branches
+* Will work on tradesman pages on the tradesman branch
+
+Richard:
+* Will create database branch and start on integration
+
+Alexander:
+* Worked on caching
+* Will work on code coverage
+
+Michael:
+* Working on Amplify
+* Will create readme branch
+* Worked on redux
+
+A longer meeting will be held on 07/05/2022 @ 12:00/12:30
+
+13:40 - End of meeting
+
 ### 05/05/2022
 17:15 - Start of meeting
 
