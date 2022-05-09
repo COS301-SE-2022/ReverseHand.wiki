@@ -3,12 +3,11 @@
 12:30 - Start of meeting
 
 Widgets are coming together
-
 Richard will assist with Flutter over the weekend
-
 AWS setup will happen Monday
-
 Fixing of consumer and tradesman branches
+
+13:10 - End of meeting
 
 ### 06/05/2022
 13:30 - Start of meeting
