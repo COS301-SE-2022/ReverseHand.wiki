@@ -1,4 +1,31 @@
 ## May 2022
+### 09/05/2022
+21:15 - Start of meeting
+
+Progress updates:
+* Alex has finished code coverage
+* Michael and Richard will start with Amplify tonight
+* Linking and unit tests this week
+* Cara and Charlotte would like to finish widgets tomorrow
+
+Demo will be recorded Wednesday evening
+
+21:20 - End of meeting
+
+### 08/05/2022
+17:00 - Start of meeting
+
+Progress updates:
+* Richard has been assisting Cara and Charlotte with UI
+
+To do:
+* User stories
+* Unit tests
+* Setting up Amplify
+* Record demo
+
+17:11 - End of meeting
+
 ### 07/05/2022
 12:30 - Start of meeting
 
