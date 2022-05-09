@@ -2,9 +2,11 @@
 ### 07/05/2022
 12:30 - Start of meeting
 
-Widgets are coming together
-Richard will assist with Flutter over the weekend
-AWS setup will happen Monday
+Progress updates:
+* Widgets are coming together
+* Richard will assist with Flutter over the weekend
+* AWS setup will happen Monday
+
 Fixing of consumer and tradesman branches
 
 13:10 - End of meeting
