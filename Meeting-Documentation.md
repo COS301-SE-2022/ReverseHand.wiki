@@ -5,6 +5,8 @@
 * Use cases were shown and explained
 * Our use of Amplify does not seem to be an issue
 
+14:26 - End of meeting
+
 ### 09/05/2022
 21:15 - Start of meeting
 
