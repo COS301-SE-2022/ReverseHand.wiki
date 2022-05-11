@@ -1,6 +1,6 @@
 ## User Stories for Demo 1
 ### Consumer:
-* As a consumer, I want to login with my details to access my account with a Consumer view.nt.
+* As a consumer, I want to login with my details to access my account with a Consumer view.
 * As a consumer, I want to see all the active job adverts that I have posted so that I can monitor them.
 * As a consumer, I want to open a detailed view of a job advert to see what bids have been placed.
 ### Tradesman
