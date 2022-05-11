@@ -11,13 +11,13 @@ Semantic versioning will be used.
 For an explanation on semantic versioning see [here](https://semver.org/)
 
 # Conventions
-## Naming Conventions
-Following typescript convention:
-* camelCase will be used for variables and functions.
-* PascalCase will be used for classes.
-* All caps will be used for constants.
+Flutters naming conventions will be followed.
+## Common Conventions
+- Classes are PascalCase.
+- Functions and variables are camelCase.
+- Files are names using snake_case.
 
-A typescript formatter will be used to format the code.
+## Redux Conventions
 
 ## Commit Conventions
 Gitmoji will be used for every commit message.
