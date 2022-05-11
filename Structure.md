@@ -1,6 +1,8 @@
 This page describes the overall file structure of the project and other conventions which will be used.
 
 # Program Structure
+## Redux
+
 
 # Branches and Pull Requests
 ## Branching Strategy
