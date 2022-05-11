@@ -1,4 +1,10 @@
 ## May 2022
+
+### 11/05/2022 - Mentor Meeting (Mr Walker) 
+14:00 - Start of meeting
+* Use cases were shown and explained
+* Our use of Amplify does not seem to be an issue
+
 ### 09/05/2022
 21:15 - Start of meeting
 
@@ -135,7 +141,7 @@ Meetings with mentors:
 
 18:40 - End of meeting
 
-### 03/05/2022: Mentor Meeting
+### 03/05/2022: Mentor Meeting (AWS)
 13:30 - Start of meeting
 
 Introductions from Matthew and Reinhardt
