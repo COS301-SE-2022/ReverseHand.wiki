@@ -1,3 +1,17 @@
-## story 1 
+# User Stories for Demo 1
+## Consumer:
+* As a consumer, I want to see all the active job adverts that I have posted so that I can monitor them.
+* As a consumer, I want to open a detailed view of a job advert to see what bids have been placed.
+## Tradesman
 
-## story 2
+
+# User Stories for the entire System
+## Consumer:
+* As a consumer, I want to create and post a job advert so that I can find a tradesman that is well-equipped for the job, at a price that
+I am comfortable with.
+* As a consumer, I want to see all the active job adverts that I have posted so that I can monitor them.
+* As a consumer, I want to open a detailed view of a job advert to see what bids have been placed.
+* As a consumer, I want to review bids made by tradesman so that I can choose the best person for the job at the best price point.
+* As a consumer, I want to create a profile with my relevant information so that I can revisit my job adverts after posting them.
+
+## Tradesman:
