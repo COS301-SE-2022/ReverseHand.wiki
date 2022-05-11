@@ -13,11 +13,13 @@ For an explanation on semantic versioning see [here](https://semver.org/)
 # Conventions
 Flutters naming conventions will be followed.
 ## Common Conventions
-- Classes are PascalCase.
-- Functions and variables are camelCase.
-- Files are names using snake_case.
+- Classes are PascalCase
+- Functions and variables are camelCase
+- Files are names using snake_case
 
 ## Redux Conventions
+- Actions are postfixed with 'Action' e.g. ExampleAction
+- Each action will have its own file also postfixed with Action e.g. example_action.dart
 
 ## Commit Conventions
 Gitmoji will be used for every commit message.
