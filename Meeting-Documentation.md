@@ -1,4 +1,22 @@
 ## May 2022
+### 11/05/2022
+20:30 - Start of meeting
+
+Redux:
+* Changed to async_redux
+* Fixes were made to the code to accommodate this
+
+Amplify:
+* Amplify is set up. Everyone should log in.
+
+Demo:
+* Charlotte will do user stories
+* Michael will discuss branching
+* Either Alex or Cara will discuss functional requirements
+* Richard and Alex will discuss unit testing
+* Actual demo will be split up
+
+21:05 - End of meeting
 
 ### 11/05/2022 - Mentor Meeting (Mr Walker) 
 14:00 - Start of meeting
