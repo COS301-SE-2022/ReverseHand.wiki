@@ -16,12 +16,12 @@ The nxrocks plugin gives Nx flutter capabilities.
 # More and better descriptions to be added
 
 # Notable Dependencies
-[asyn_redux](https://pub.dev/packages/async_redux):
+[asyn_redux](https://pub.dev/packages/async_redux): \
 It is a wrapper around the design pattern with special functionality pertaining to flutter such as rebuilding widgets after the store has changed. It differs from the traditional redux pattern by forgoing middleware and allowing asynchronous functions inside the reducer thereby allowing API call logic to be placed into the reducer.
 
-Amplify Dependencies:
-The below dependencies are specifically for Amplify's integration into flutter.
-[amplify_flutter](https://pub.dev/packages/amplify_flutter)
-[amplify_datastore)(https://pub.dev/packages/amplify_datastore/example)
-This will most likely be removed as we don't plan on using the datastore functionality but more research is required.
+Amplify Dependencies: \
+The below dependencies are specifically for Amplify's integration into flutter. \
+[amplify_flutter](https://pub.dev/packages/amplify_flutter) \
+[amplify_datastore](https://pub.dev/packages/amplify_datastore/example) \
+This will most likely be removed as we don't plan on using the datastore functionality but more research is required. \
 [amplify_api](https://pub.dev/packages/amplify_api)
