@@ -13,10 +13,12 @@ Flutter/Darts built in testing environment will use.
 Nx along with the nxrocks plugin will be used.
 The nxrocks plugin gives Nx flutter capabilities.
 
-# More and better descriptions to be added
+# Design
+The app's state will be managed using the [redux](https://redux.js.org/) design pattern. More specifically a modified one as we do not make use of middleware instead we use asynchronous reducers as it is easier to work with. \ \
+Our API is making use of [GraphQl](https://graphql.org/).
 
 # Notable Dependencies
-[asyn_redux](https://pub.dev/packages/async_redux): \
+[async_redux](https://pub.dev/packages/async_redux): \
 It is a wrapper around the design pattern with special functionality pertaining to flutter such as rebuilding widgets after the store has changed. It differs from the traditional redux pattern by forgoing middleware and allowing asynchronous functions inside the reducer thereby allowing API call logic to be placed into the reducer.
 
 Amplify Dependencies: \
