@@ -14,7 +14,7 @@ Nx along with the nxrocks plugin will be used.
 The nxrocks plugin gives Nx flutter capabilities.
 
 # Design
-The app's state will be managed using the [redux](https://redux.js.org/) design pattern. More specifically a modified one as we do not make use of middleware instead we use asynchronous reducers as it is easier to work with. \ \
+The app's state will be managed using the [redux](https://redux.js.org/) design pattern. More specifically a modified one as we do not make use of middleware instead we use asynchronous reducers as it is easier to work with. \
 Our API is making use of [GraphQl](https://graphql.org/).
 
 # Notable Dependencies
