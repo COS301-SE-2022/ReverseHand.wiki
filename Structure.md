@@ -4,17 +4,31 @@ This page describes the overall file structure of the project and other conventi
 ## Redux
 
 ## Folder Structure
+### General folder structure
 ```
 ├── apps
 │  ├── app
 │   ├── lib
-│    ├── main.dart // main dart file, only there as an entry point to the rest of the app
-├── lib
+│    ├── main.dart //main dart file, only there as an entry point to the rest of the app
+├── libs
 │  ├── package //a package contains files relevant to a certain feature
 │   ├── lib
 │    ├── .dart files //widget implementation
 │   ├── tests
 │    ├── .dart files //tests
+```
+### Current folder structure
+```
+├── apps
+│  ├── app
+│   ├── lib
+│    ├── main.dart //main dart file, only there as an entry point to the rest of the app
+├── libs
+│  ├── amplify //integration with AWS Amplify 
+│  ├── consumer //consumer specific components
+│  ├── general //shared screens between tradesman and consumer
+│  ├── redux_comp //where redux pattern components are stored
+│  ├── tradesman //tradesman specific components
 ```
 
 # Branches and Pull Requests
