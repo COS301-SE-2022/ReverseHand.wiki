@@ -13,7 +13,7 @@ This page describes the overall file structure of the project and other conventi
 `│----    ├── lib`\
 `│-----     ├── .dart files //widget implementation`\
 `│----    ├── tests`\
-`│-----     ├── .dart files //tests`\
+`│-----     ├── .dart files //tests`
 
 
 # Branches and Pull Requests
