@@ -3,6 +3,7 @@ This page describes the overall file structure of the project and other conventi
 # Program Structure
 ## Redux
 
+## Folder Structure
 
 # Branches and Pull Requests
 ## Branching Strategy
