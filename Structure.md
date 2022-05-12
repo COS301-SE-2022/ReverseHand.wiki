@@ -5,15 +5,15 @@ This page describes the overall file structure of the project and other conventi
 
 ## Folder Structure
 `├── apps`\
-`│   ├── app`\
-`│    ├── lib`\
-`│     ├── main.dart // main dart file, only there as an entry point to the rest of the app`\
+`│---   ├── app`\
+`│----   ├── lib`\
+`│-----    ├── main.dart // main dart file, only there as an entry point to the rest of the app`\
 `├── lib`\
-`│   ├── package //a package contains files relevant to a certain feature`\
-`│    ├── lib`\
-`│     ├── .dart files //widget implementation`\
-`│    ├── tests`\
-`│     ├── .dart files //tests`\
+`│---  ├── package //a package contains files relevant to a certain feature`\
+`│----    ├── lib`\
+`│----     ├── .dart files //widget implementation`\
+`│----    ├── tests`\
+`│-----     ├── .dart files //tests`\
 
 
 # Branches and Pull Requests
