@@ -11,7 +11,7 @@ This page describes the overall file structure of the project and other conventi
 `├── lib`\
 `│---  ├── package //a package contains files relevant to a certain feature`\
 `│----    ├── lib`\
-`│----     ├── .dart files //widget implementation`\
+`│-----     ├── .dart files //widget implementation`\
 `│----    ├── tests`\
 `│-----     ├── .dart files //tests`\
 
