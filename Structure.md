@@ -2,8 +2,9 @@ This page describes the overall file structure of the project and other conventi
 
 # Program Structure
 ## Redux
-
-## Folder Structure
+├── redux_comp
+│  ├── app_state.dart //the store
+│  ├── actions // where all actions/reducer combos will go
 ### General folder structure
 ```
 ├── apps
