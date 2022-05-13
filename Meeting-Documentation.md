@@ -1,4 +1,19 @@
 ## May 2022
+### 12/05/2022 - Mentor Meeting (AWS)
+13:30 - Start of meeting
+
+Designs:
+* Not final at the moment
+* Will update them with prototypes, colour palettes etc
+
+Secrets Manager for API Keys
+
+Demo:
+* Demo of our latest code was approved
+* Github best practices will be shared
+
+13:50 - End of meeting
+
 ### 11/05/2022
 20:30 - Start of meeting
 
