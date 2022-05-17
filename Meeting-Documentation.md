@@ -1,4 +1,32 @@
 ## May 2022
+### 15/05/2022
+18:05 - Start of meeting
+
+* Alexander will continue with code pipeline
+* Richard will start figuring out AWS Cognito
+* Michael and Richard will revise database as we go
+
+Use cases:
+* Placing a bid as a tradesman (Cara and Alexander)
+* Choosing a bid as a consumer (Charlotte and Michael)
+* Viewing bids (Charlotte and Michael) 
+* Rating a tradesman (Cara and Michael)
+* Closing a bid (Charlotte and Michael)
+* Login/Signup (Cara and Richard) 
+Optional use cases:
+* Profiles
+
+Assume cash payments for the moment
+
+18:28 - End of meeting
+### 13/05/2022
+19:30 - Start of meeting
+
+We will work in frontend and backend pairs for better workflow
+
+Look into Flutter themes
+
+19:40 - End of meeting
 ### 12/05/2022 - Mentor Meeting (AWS)
 13:30 - Start of meeting
 
