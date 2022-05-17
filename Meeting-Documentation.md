@@ -1,4 +1,17 @@
 ## May 2022
+### 17/05/2022
+19:13 - Start of meeting
+
+Designs:
+* Add email address to tradesman bids
+* Showed current designs
+
+Current research:
+* Richard for Cognito
+* Alexander on pipeline
+
+19:23 - End of meeting
+
 ### 15/05/2022
 18:05 - Start of meeting
 
