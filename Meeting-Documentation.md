@@ -1,4 +1,16 @@
 ## May 2022
+### 20/05/2022
+19:00 - Start of meeting
+
+Updates:
+* Cara and Charlotte are looking into shared widgets
+* Alexander is busy with code pipeline
+* Richard and Michael have set up AWS Cognito
+
+Add to SRS doc
+
+19:20 - End of meeting
+
 ### 17/05/2022
 19:13 - Start of meeting
 
