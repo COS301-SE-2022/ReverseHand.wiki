@@ -1,4 +1,14 @@
 ## May 2022
+### 22/05/2022
+20:10 - Start of meeting
+
+Updates:
+* Login/signup library will be created
+* Shared widgets are being worked on
+* Database is being altered to reflect newest schema
+
+20:20 - End of meeting
+
 ### 20/05/2022
 19:00 - Start of meeting
 
