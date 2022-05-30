@@ -1,4 +1,25 @@
 ## May 2022
+### 26/05/2022 - Mentor Meeting (AWS)
+
+### 25/05/2022
+22:00 - Start of meeting
+Database:
+* Richard and Michael had meeting with AWS mentors about database. 
+* Access patterns identified for NoSQL database.
+
+UI:
+* Working on popups next
+
+22:43 - End of meeting
+
+### 25/05/2022 - Mentor Meeting (Mr Walker)
+12:00 - Start of meeting
+* Use cases discussed - will be shown in next meeting.
+* Class diagram feedback: include frontend and backend
+* AWS code pipeline to github code pipeline issues. Email sent to all relevant parties by Alexander.
+
+12:25 - End of meeting
+
 ### 22/05/2022
 20:10 - Start of meeting
 
