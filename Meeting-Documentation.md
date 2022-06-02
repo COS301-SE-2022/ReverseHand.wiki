@@ -1,3 +1,23 @@
+## June 2022
+### 02/06/2022 - Mentor Meeting (AWS)
+13:30 - Start of meeting
+* Lambda
+* Will not have to verify cell numbers, only emails at this point
+* Do not make S3 buckets public
+* AWS Lambda recommended for Code Deployment
+* Permissions will be altered
+* APK over AppBundle, but maybe both. 
+* Use Chrome Emulator for now
+* Help with cloud formation error
+
+14:10 - End of meeting 
+
+### 01/06/2022
+19:00 - Start of meeting
+Setting of deadlines for Demo 3
+
+19:14 - End of meeting
+
 ## May 2022
 ### 26/05/2022 - Mentor Meeting (AWS)
 
