@@ -1,4 +1,32 @@
 ## June 2022
+
+### 06/06/2022 
+16:30 - Start of meeting
+Database:
+* Richard explained the NoSQL Database and how it works
+* Members were shown how to create items in the database
+
+API:
+* Michael demonstrated API calls
+* Frontend will interact with store and models
+
+17:00 - End of meeting
+
+### 05/06/2022
+20:30 - Start of meeting
+* Database will be explained to all members on 06/06/2022
+Deadlines:
+* Code by Wednesday
+* Thursday to clean everything up and add comments to explain
+SRS Document:
+* Charlotte: User stories and User characteristics
+* Cara: Use cases
+* Michael: FR and architectural structure
+* Richard: Class diagrams
+* Alex: Code deployment
+* Service contracts need to be figured out
+
+
 ### 02/06/2022 - Mentor Meeting (AWS)
 13:30 - Start of meeting
 * Lambda
