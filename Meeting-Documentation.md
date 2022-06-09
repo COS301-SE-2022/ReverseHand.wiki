@@ -1,6 +1,7 @@
 ## June 2022
 ### 09/06/2022 - Mentor Meeting (AWS)
 14:30 - Start of meeting
+
 Bids:
 * Consider not downloading quotes, but displaying info in app
 * Change bid names
