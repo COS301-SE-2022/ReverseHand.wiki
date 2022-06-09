@@ -14,9 +14,10 @@ This page describes the overall file structure of the project and other conventi
 ├── apps
 │  ├── app
 │   ├── lib
-│    ├── main.dart //main dart file, only there as an entry point to the rest of the app, routes are also defined there
+│    ├── main.dart // main dart file, only there as an entry point to the rest of the app
+// routes are also defined there
 ├── libs // contains all sub libraries such as redux and pages for different views
-│  ├── package //a package contains files relevant to a certain feature
+│  ├── package // a package contains files relevant to a certain feature
 │   ├── lib
 │    ├── pages // folder containing the various pages
 │    ├── widgets // folder containing custom widgets used in app
