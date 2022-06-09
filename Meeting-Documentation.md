@@ -1,5 +1,42 @@
 ## June 2022
+### 09/06/2022 - Mentor Meeting (AWS)
+14:30 - Start of meeting
+Bids:
+* Consider not downloading quotes, but displaying info in app
+* Change bid names
 
+Git:
+* Management might be discussed
+* Explaining what went wrong with pull request
+
+SRS Document will be sent when done 
+
+Michael and Richard will meet with Reinhardt on Monday to discuss database again.
+
+14:55 - End of meeting
+### 08/06/2022 - Mentor Meeting (Mr Walker)
+10:00 - Start of meeting
+* App demo shown
+* Clarification given on architecture for SRS
+* Clarification given on service contracts
+* Additional ideas given for future demos
+
+10:16 - End of meeting
+
+### 07/06/2022
+17:00 - Start of meeting
+Current issues:
+* Login OTP
+* Async
+
+Current use cases:
+* Viewing a bid
+* Creating a bid
+* Shortlist a bid
+* Accept a bid
+* Viewing jobs as a tradesman
+
+17:15 - End of meeting
 ### 06/06/2022 
 16:30 - Start of meeting
 Database:
