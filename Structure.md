@@ -4,7 +4,8 @@ This page describes the overall file structure of the project and other conventi
 ## Redux
 ```
 ├── redux_comp
-│  ├── app_state.dart //the store
+│  ├── redux_comp.dart // for exporting commonly used files such as app_state.dart
+│  ├── app_state.dart // the store
 │  ├── actions // where all actions/reducer combos will go
 │  ├── models // where all models for different parts of the appstate go
 ```
@@ -13,13 +14,14 @@ This page describes the overall file structure of the project and other conventi
 ├── apps
 │  ├── app
 │   ├── lib
-│    ├── main.dart //main dart file, only there as an entry point to the rest of the app
+│    ├── main.dart //main dart file, only there as an entry point to the rest of the app, routes are also defined there
 ├── libs
 │  ├── package //a package contains files relevant to a certain feature
 │   ├── lib
-│    ├── .dart files //widget implementation
-│   ├── tests
-│    ├── .dart files //tests
+│    ├── pages // folder containing the various pages
+│    ├── widgets // folder containing custom widgets used in app
+│    ├── methods // functions used to populate pages e.g. generate a list of widgets to use
+│   ├── tests // folder where all tests go
 ```
 ### Current folder structure
 ```
