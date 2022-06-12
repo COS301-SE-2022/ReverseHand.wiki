@@ -1,4 +1,22 @@
 ## June 2022
+### 12/06/2022
+18:00 - Start of meeting
+
+Meetings:
+* 10:30 Monday with Mr Walker to discuss architecture
+* Monday, Richard and Michael will meet with AWS Mentors to discuss database
+
+This week:
+* Rewrite lambda functions 
+* Setup Cognito
+* Sign in with Google/Apple/Facebook
+* Place a bid UI
+* Add fonts
+* Navigation
+
+Possible use cases discussed for Demo 3.
+
+18:13 - End of meeting
 ### 09/06/2022 - Mentor Meeting (AWS)
 14:30 - Start of meeting
 
