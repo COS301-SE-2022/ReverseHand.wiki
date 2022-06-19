@@ -1,4 +1,24 @@
 ## June 2022
+
+### 15/06/2022 - Mentor Meeting (AWS)
+
+11:30 - Start of meeting
+* Demo Tips for the future
+* Discussed architecture
+* SRS Document 
+* Frontend - a focus on UX this demo
+* Went through use cases for the demo
+
+11:55 - End of meeting
+
+### 13/06/2022 - Mentor Meeting (Mr Walker)
+
+10:00 - Start of meeting
+Discussions of architectural diagrams:
+* Made technology neutral
+* Make communications a bit clearer - add descriptions
+* Discussed technology and reasons for technology
+
 ### 12/06/2022
 18:00 - Start of meeting
 
