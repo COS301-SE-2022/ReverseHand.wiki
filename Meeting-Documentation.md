@@ -1,4 +1,27 @@
 ## June 2022
+### 23/06/2022 - Mentor Meeting (AWS)
+
+13:29 - Start of meeting
+
+* UI Assistance scheduled for next week
+* Sign in with Google options
+* Naming conventions - "consumer" = "client" and "tradesman" = "contractor"
+
+13:39 - End of meeting
+
+### 19/06/2022 
+
+18:00 - Start of meeting
+
+* Showed newest UI
+* There was issues with Cloudformation that was fixed
+
+For the next week:
+* Geolocation and User Profiles
+* Popups
+* Further UI additions like a navbar
+
+18:25 - End of meeting
 
 ### 15/06/2022 - Mentor Meeting (AWS)
 
