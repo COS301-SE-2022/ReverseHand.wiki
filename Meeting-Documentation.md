@@ -1,3 +1,15 @@
+## July 2022
+### 06/07/2022 - Group Meeting
+
+21:00 - Start of meeting
+
+* Richard figured out Google API for location searching
+* Week plan is to start implementing notifications
+* Figure out push notifications, and notification overlay for UI
+* Reconfigure sign-up for different users 
+
+21:12 - End of meeting
+
 ## June 2022
 ### 23/06/2022 - Mentor Meeting (AWS)
 
