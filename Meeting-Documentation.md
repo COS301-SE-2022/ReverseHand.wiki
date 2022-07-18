@@ -1,5 +1,19 @@
 ## July 2022
-### 06/07/2022 - Group Meeting
+### 14/07/2022 - Mentor Meeting (AWS)
+
+13:30 - Start of meeting
+
+What should be editable in profile?
+* Name
+* Number
+* Email will not be editable
+
+* Push notifications
+* Filtering will be worked on next 
+
+13:39 - End of meeting
+
+### 06/07/2022
 
 21:00 - Start of meeting
 
@@ -11,6 +25,28 @@
 21:12 - End of meeting
 
 ## June 2022
+### 30/06/2022
+
+13:26 - Start of meeting
+
+* No AWS mentor meeting for today
+* Secrets Manager
+* Add to the project board
+* Discussed use cases for next week
+
+13:46 - End of meeting
+
+### 27/06/2022
+
+19:30 - Start of meeting
+
+* Google Fonts will be used
+* Google API for Location
+* Some UI clarification
+* A Loading Screen must be made
+
+19:47 - End of meeting
+
 ### 23/06/2022 - Mentor Meeting (AWS)
 
 13:29 - Start of meeting
