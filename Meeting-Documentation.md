@@ -3,7 +3,7 @@
 
 13:30 - Start of meeting
 
-What should be editable in profile?
+What should be editable in profile:
 * Name
 * Number
 * Email will not be editable
