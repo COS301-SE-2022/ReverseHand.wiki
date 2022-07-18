@@ -8,6 +8,7 @@ What should be editable in profile:
 * Number
 * Email will not be editable
 
+Other:
 * Push notifications
 * Filtering will be worked on next 
 
