@@ -1,4 +1,82 @@
 ## July 2022
+### 28/07/2022 - Mentor Meeting (AWS)
+
+13:30 - Start of meeting 
+
+Chat app:
+* Demo of what we have
+* Discussion of archiving in future
+
+Rating:
+* Showed UI
+* Backend to be implemented
+
+* Future profile ideas discussed
+* showed location
+
+* Logging in with Google will be done
+* Apple ID sign in should be removed
+* Look into special icons that cannot be cut off
+
+Database:
+* encrypting user detail, maybe chat encryption as well
+* no plaintext in database
+
+13:50 - End of meeting
+
+### 27/07/2022 
+
+19:15 - Start of meeting
+
+* Final bugs identified and fixed
+* Final UI issues identified and fixed
+* Integration tests
+
+23:00 - End of meeting
+
+### 26/07/2022 - Mentor Meeting (Mr Walker)
+
+12:00 - Start of meeting
+
+* Demo of what we currently have
+* Recommended to implement in-app chat functionality
+* Think about how re-bidding works
+* Review system
+
+For Demo 3:
+* Also show backend and what is impressive there
+* Show integration testing
+* Explain what each person did on an individual basis
+
+Goals for Demo 4:
+* Wow factor - locations, special loaders for UI etc
+* Redux pattern explained in-depth
+
+Documentation questions:
+* Installation manual
+* Deployment model
+
+### 23/07/2022 
+
+09:30 - Start of meeting
+
+Filtering:
+* Fixing the UI
+* Implementing logic
+
+* editing/deleting logic should be connected next
+* loading icons and error messages
+* think about how we will close the entire job off
+* Lists in GraphQL explained among backend team
+
+Quotes:
+* materials
+* labour
+* misc
+* link to website ?
+
+09:55 - End of meeting
+
 ### 18/07/2022 - Mentor Meeting (Mr Schreuder)
 
 16:30 - Start of meeting
