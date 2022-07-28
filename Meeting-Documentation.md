@@ -1,4 +1,17 @@
 ## July 2022
+### 18/07/2022 - Mentor Meeting (Mr Schreuder)
+
+16:30 - Start of meeting
+
+* We confirmed that there is not currently an issue we need help with
+* Discussion of how far we think we are
+* Looking at Project Board
+* Confirmed we will be able to demo from main branch. Look at version bumping
+* Deployment will count in our favour. Further discussion about what exaclty deployment entails. Important to be able to demo from a phone.
+* Cloudformation counts as part of infrastructure as code
+
+16:58 - End of meeting
+
 ### 14/07/2022 - Mentor Meeting (AWS)
 
 13:30 - Start of meeting
