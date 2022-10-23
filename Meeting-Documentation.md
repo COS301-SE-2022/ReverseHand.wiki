@@ -1,4 +1,16 @@
 ## July 2022
+### 30/07/2022
+
+14:00 - Start of meeting
+
+Filtering for tradesman - UI and backend
+Hashing
+Refactoring
+Sign in with google/facebook
+Wow factor to be discussed
+
+14:20 - End of meeting
+
 ### 28/07/2022 - Mentor Meeting (AWS)
 
 13:30 - Start of meeting 
