@@ -1,4 +1,17 @@
 ## August 2022
+
+### 08/08/2022
+
+11:00 - Start of meeting
+* Notifications UI, consumer Profile
+* Michael busy with notifications backend. Scoring adverts
+* Cara is fixing appBar UI, quotes PDF
+* Richard got force refresh to work. Need a way to hide the facebook and google client secrets, then will finish social sign in. try start doing admins backend
+* Will find something for Alex this week
+* Leaving hashing for now
+
+11:11 - End of meeting
+
 ### 04/08/2022
 
 13:30 - Start of meeting
