@@ -6,8 +6,6 @@ Find all needed documentation and information have been linked below.
 * [Meeting Documentation](https://github.com/COS301-SE-2022/ReverseHand/wiki/Meeting-Documentation)
 * [Structure](https://github.com/COS301-SE-2022/ReverseHand/wiki/Structure)
 * [Technology Stack](https://github.com/COS301-SE-2022/ReverseHand/wiki/Technology-Stack)
-* [User Stories](https://github.com/COS301-SE-2022/ReverseHand/wiki/User-Stories)
-* [SRS Document](https://drive.google.com/file/d/1yrFzSa0Ur2J5dhRUHC9R6qRWBA_aOYh6/view?usp=sharing)
 * [Installation of Mobile App](https://github.com/COS301-SE-2022/ReverseHand/wiki/Installation-of-Mobile-App)
 
 
