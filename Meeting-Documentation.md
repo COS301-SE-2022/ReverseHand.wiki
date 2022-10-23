@@ -1,5 +1,44 @@
 ## August 2022
 
+### 23/08/2022 - Mentor Meeting (Mr Walker)
+
+11:30 - Start of meeting
+* Telling him where we are
+* Meeting with Ms Baror tomorrow
+* Speaking about subsystems should be explained
+* Discussing wow factor
+
+11:40 - End of meeting
+
+### 16/08/2022 - Mentor Meeting (Mr Walker)
+
+11:30 - Start of meeting
+
+Where can we improve:
+* No specific area necessarily to need improvement
+* Git contributions do not look bad, try to be as consistent as possible
+
+* Talking about automatic login and social sign in
+
+* Demo 4 will be online
+
+Deployment:
+* Just be able to access online
+* Have a distribution means set up where the APK can be downloaded, create a website for that. 
+* Maybe check on github pages - free static website
+
+### 11/08/2022 - Mentor Meeting (AWS)
+
+13:30 - Start of meeting
+
+* Matthew not joining today
+* Meeting with James next week 14:00-15:00
+* Potentially reinhardt or matthew flying up for demo day
+* How will admin work? Separate page on application 
+* Discussing final wow factors
+
+13:42 - end of meeting 
+
 ### 08/08/2022
 
 11:00 - Start of meeting
