@@ -6,4 +6,5 @@ Find all needed documentation and information have been linked below.
 * [Installation of Mobile App](https://github.com/COS301-SE-2022/ReverseHand/wiki/Installation-of-Mobile-App)
 * [Slideshow summary](https://github.com/COS301-SE-2022/ReverseHand/blob/develop/documentation/slideshow_readme.pdf)
 * [Research](https://github.com/COS301-SE-2022/ReverseHand/wiki/Research)
+* [Project management tools](https://github.com/COS301-SE-2022/ReverseHand/wiki/Project-Management-Tools)
 
