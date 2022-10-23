@@ -7,6 +7,7 @@ Find all needed documentation and information have been linked below.
 * [Structure](https://github.com/COS301-SE-2022/ReverseHand/wiki/Structure)
 * [Technology Stack](https://github.com/COS301-SE-2022/ReverseHand/wiki/Technology-Stack)
 * [Installation of Mobile App](https://github.com/COS301-SE-2022/ReverseHand/wiki/Installation-of-Mobile-App)
+* [Slideshow summary](https://github.com/COS301-SE-2022/ReverseHand/blob/develop/documentation/slideshow_readme.pdf)
 
 
 
