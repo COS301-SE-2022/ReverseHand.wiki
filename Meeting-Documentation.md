@@ -1,5 +1,48 @@
 ## August 2022
 
+### 30/08/2022 - Mentor Meeting (Mr Walker)
+
+11:30 - Start of meeting
+
+Meeting with Mrs Baror:
+* Had to do in-app payments
+* Sentiment analysis on chat app
+* More statistics
+
+For the demo: should we mention the issues? 
+* Demo in way that flaws aren’t exposed. Only mention is asked 
+* Frame it in the most positive way
+
+11:41 - End of meeting
+
+### 24/08/2022 - Mentor Meeting (Ms Baror)
+
+17:41 - Start of meeting
+
+* Explaining highlights of our app
+
+Wow-factor in mind:
+* Create a system to score the advert based on certain criteria
+
+Admin system - what does it do?
+* reviewing adverts
+* reviewing bids
+* reviewing reviews
+
+Sentiment analysis:
+* Natural language processing. 
+* Text summarisation/classification
+* Being able to see from the admin side
+* Admin should also use messages people are sending (could be useful)
+
+Tips for demoing:
+* Keep away from too specific words
+* Explain WHY
+
+See again in two weeks, explaining system more lively
+
+18:11 end of meeting
+
 ### 23/08/2022 - Mentor Meeting (Mr Walker)
 
 11:30 - Start of meeting
