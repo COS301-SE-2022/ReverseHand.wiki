@@ -1,7 +1,26 @@
 ## August 2022
-### 03/08/2022
+### 04/08/2022
 
-16:30 - Mentor meeting (Arne)
+13:30 - Start of meeting
+
+Testing:
+* Locally call lambda functions for testing
+* Codepipeline is an option
+
+UI:
+* A flow for quotes
+* Make a bid + upload a quote at your leisure
+
+Approved ideas:
+* Scoring for an advert
+* Auto flagging for admin system, auto-cleaning 
+
+Other ideas:
+* Image recognition, might be too expensive 
+
+### 03/08/2022 - Mentor meeting (Arne)
+
+16:30 - Start of meeting
 
 Wow-factor: 
 * Admin system - flagging
