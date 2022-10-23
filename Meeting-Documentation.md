@@ -1,5 +1,59 @@
-## August 2022
+## September 2022
 
+### 07/09/2022 - Mentor Meeting (Ms Baror)
+
+17:40 - Start of meeting
+
+Demo advice:
+* Tell them why we made a certain decision
+* Could do some text summarization and sentiment analysis
+* Good goal for demo 4 is visualization on admin system
+
+Richard gave metric ideas and Ms Baror liked it
+
+18:06 - end of meeting
+
+### 06/09/2022 - Mentor Meeting (Mr Walker)
+
+11:30 - Start of meeting
+
+Updates:
+* We have an activity stream that works
+* Profile photo can be uploaded
+* Showing payment system and explaining conversation with Mrs Baror - she suggested a mock payment system
+
+Going forward:
+* Admin system
+* Linking
+* Sentiment analysis
+
+Questions from our side:
+* What are they interested in: what it does or HOW it does it? 
+Combo of both. Explain the need of the system and then explain 
+* Show unique pieces of functionality without duplicating functionality
+* Consider showing the lifecycle of a bid 
+
+11:50 - end of meeting
+
+### 01/09/2022 - Mentor Meeting (AWS)
+
+13:30 - Start of meeting
+
+09/01 Start of meeting 13:30
+
+* Payment gateway issues to be discussed with Ms Baror 
+
+Notifications:
+* Able to make queries with lambda to appsync
+* Wondering about our implementation 
+
+* AWS pinpoints for user metrics
+* Sacrifice storage for efficiency 
+* Can talk to someone about Cognito so that Richard is well-prepared for the demo
+
+13:44 end of meeting 
+
+## August 2022
 ### 30/08/2022 - Mentor Meeting (Mr Walker)
 
 11:30 - Start of meeting
