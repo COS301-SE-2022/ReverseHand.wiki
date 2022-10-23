@@ -1,3 +1,24 @@
+## August 2022
+### 03/08/2022
+
+16:30 - Mentor meeting (Arne)
+
+Wow-factor: 
+* Admin system - flagging
+* Something that happens without human intervention 
+* Other idea: scoring system for an advert. Quantitative scoring for quality
+* What happens if there are a lot of adverts - explaining filtering
+* Wow factor should just round app off
+
+* Some recommendations could be displayed, through historical data
+* Quantitative scoring for the quality
+* On admin side, might be too much work. Auto cleaning, as a self-management element
+* Try to keep it simple but attributive to current functionality
+
+UI: 
+* Make widgets more rich, make rounding more slight
+
+
 ## July 2022
 ### 30/07/2022
 
