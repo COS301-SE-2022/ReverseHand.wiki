@@ -3,11 +3,11 @@
 
 14:00 - Start of meeting
 
-Filtering for tradesman - UI and backend
-Hashing
-Refactoring
-Sign in with google/facebook
-Wow factor to be discussed
+* Filtering for tradesman - UI and backend
+* Hashing
+* Refactoring
+* Sign in with google/facebook
+* Wow factor to be discussed
 
 14:20 - End of meeting
 
