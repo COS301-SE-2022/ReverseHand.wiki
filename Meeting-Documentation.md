@@ -1,6 +1,4 @@
 ## September 2022
-<details>
-<summary> September minutes </summary>
 ### 22/09/2022 - Mentor Meeting (Ms Baror)
 
 18:30 - Start of meeting
@@ -116,7 +114,7 @@ Notifications:
 * Can talk to someone about Cognito so that Richard is well-prepared for the demo
 
 13:44 end of meeting 
-</details>
+
 ## August 2022
 ### 30/08/2022 - Mentor Meeting (Mr Walker)
 
