@@ -1,4 +1,66 @@
 ## September 2022
+### 22/09/2022 - Mentor Meeting (Ms Baror)
+
+18:30 - Start of meeting
+
+Advice:
+* Speak slowly
+* What about architectural decisions
+* The database choices and why 
+* Speak less about project management 
+* Why is our system so user friendly - content of the fourth lecture
+
+### 20/09/2022 - Mentor Meeting (Mr Walker)
+
+17:30 - Start of meeting
+
+Updates:
+* Showing metrics on admin system
+* Filtering explanation
+
+Advice for demo:
+* Do not add more once app is stable 
+* What is the problem the app is solving
+
+17:53 - End of meeting
+
+### 15/09/2022
+
+16:35 - Start of meeting
+
+To do:
+* Limited profiles
+* Change bid range to specific price
+* The notifications are being fixed
+
+* Can maybe use pinpoint for sentiment analysis
+* We will start working on scripts next week
+
+16:49 - end of meeting
+
+### 15/09/2022 - Mentor Meeting (AWS)
+
+Informing them of when we demo - 29 Sept 11:00, will send demo link
+
+Updates:
+* We redesigned the database
+* Pull down to refresh is being implemented
+* Showing admin system - specifically metrics
+
+Feedback:
+* Try to zero the chart - have 0 axis visible
+
+### 13/09/2022 - Mentor Meeting (Mr Walker)
+
+11:30 - Start of meeting
+
+* Looking to have MVP by Sunday 
+* Meeting with Mrs Baror 22 September
+* Richard working on admin system
+* Redesigned our database
+* Showing our app metrics
+
+11:43 - End of meeting
 
 ### 07/09/2022 - Mentor Meeting (Ms Baror)
 
